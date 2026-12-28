@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isora · Centro de desarrollo y aprendizaje · Otoño 2027</title>
+<meta name="description" content="Isora abre en otoño de 2027 en Guía de Isora (Tenerife): pedagogía y acompañamiento en dificultades de aprendizaje, cerca de casa y sin prisas.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Isora · Otoño 2027">
+<meta property="og:description" content="Isora abre en otoño de 2027 en Guía de Isora (Tenerife): pedagogía y acompañamiento en dificultades de aprendizaje, cerca de casa y sin prisas.">
+<meta property="og:image" content="https://isoracentro.es/img/fondo-otono.jpg">
+<style>
+@font-face{font-family:'Fredoka';font-weight:500;font-display:swap;src:url(fonts/fredoka-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Fredoka';font-weight:600;font-display:swap;src:url(fonts/fredoka-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:400;font-display:swap;src:url(fonts/nunito-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:600;font-display:swap;src:url(fonts/nunito-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:700;font-display:swap;src:url(fonts/nunito-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:800;font-display:swap;src:url(fonts/nunito-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Caveat';font-weight:700;font-display:swap;src:url(fonts/caveat-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Caveat Brush';font-weight:400;font-display:swap;src:url(fonts/caveat-brush-latin-400-normal.woff2) format('woff2')}
+
+body{margin:0;background:#FAF7F2}
+a{color:#3F7F82}a:hover{color:#2E3B43}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:500;margin:0;line-height:1.08}
+p{margin:0}
+.isf input:focus,.isf textarea:focus{outline:2px solid #3F7F82;outline-offset:1px}
+@media (max-width: 760px){.hoja{display:none}}
+@media (max-width: 600px){.rejilla-rec{grid-template-columns:1fr 1fr!important;gap:12px!important}.rejilla-rec article > div:last-child{padding:12px!important}.rejilla-rec h3{font-size:16px!important}.rejilla-rec p{font-size:13px!important}.rejilla-rec article > div:last-child > div:last-child{flex-direction:column;align-items:stretch!important}.rejilla-rec a{justify-content:center}}
+
+
+
+/* Efecto ligado al desplazamiento */
+.bl{will-change:translate,rotate,opacity;transition:translate .12s linear,rotate .12s linear,opacity .12s linear}
+</style>
+</head>
+<body>
+
+<div style="font-family: Nunito, system-ui, sans-serif; color: #2E3B43; background: #FAF7F2; font-size: 17px; line-height: 1.6; width: 100%">
+
+<!-- NAV -->
+<header style="background: #FAF7F2; border-bottom: 1px solid #ECE6DC">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px">
+<a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #2E3B43">
+<svg width="44" height="54" viewBox="-30 -70 60 75" aria-hidden="true"><path d="M0 0 C-1 -10 -1.5 -20 0 -28" stroke="#2E3B43" stroke-width="3.4" fill="none" stroke-linecap="round"/><g stroke="#2E3B43" stroke-width="2.3" fill="none" stroke-linecap="round"><path d="M0 -26 C-6 -32 -16 -38 -20 -46"/><path d="M0 -26 C-3 -34 -7 -47 -9 -55"/><path d="M0 -26 C3 -34 7 -47 9 -55"/><path d="M0 -26 C6 -32 16 -38 20 -46"/></g><circle cx="-21" cy="-46" r="8.5" fill="#2F8A8F"/><circle cx="-9" cy="-55" r="9.5" fill="#F2B441"/><circle cx="9" cy="-55" r="9.5" fill="#D7774C"/><circle cx="21" cy="-46" r="8.5" fill="#2F8A8F"/><circle cx="0" cy="-61" r="8" fill="#4E9DA0"/></svg>
+<span style="font-family: Fredoka, sans-serif; font-weight: 600; font-size: 30px; line-height: 1">isora<span style="display: block; font-family: Nunito, sans-serif; font-weight: 700; font-size: 12px; color: #6B7479; letter-spacing: 0.2px">Centro de desarrollo y aprendizaje</span></span>
+</a>
+<a href="#recursos" style="margin-left: auto; color: #2E3B43; text-decoration: none; font-weight: 700; font-size: 15px; padding: 10px 4px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Material gratis</a>
+<a href="https://wa.me/34635767129" style="display: inline-flex; align-items: center; gap: 8px; background: #3F7F82; color: #fff; text-decoration: none; font-weight: 700; font-size: 15px; padding: 12px 18px; border-radius: 999px; min-height: 44px; box-sizing: border-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Escríbenos</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section style="background: #F3E7D9 url('img/fondo-otono.jpg') center / cover no-repeat; overflow: hidden; position: relative">
+<svg width="30" height="30" viewBox="-12 -12 24 24" class="hoja" aria-hidden="true" style="position:absolute;left:6%;top:12%;transform:rotate(-30deg);opacity:.75"><path d="M0-10C7-6 8 4 0 10C-8 4-7-6 0-10Z" fill="#D9A574"/><path d="M0-8V9" stroke="#8A6247" stroke-width="1" fill="none" opacity=".5"/></svg><svg width="22" height="22" viewBox="-12 -12 24 24" class="hoja" aria-hidden="true" style="position:absolute;left:46%;top:8%;transform:rotate(25deg);opacity:.75"><path d="M0-10C7-6 8 4 0 10C-8 4-7-6 0-10Z" fill="#C98C66"/><path d="M0-8V9" stroke="#8A6247" stroke-width="1" fill="none" opacity=".5"/></svg><svg width="28" height="28" viewBox="-12 -12 24 24" class="hoja" aria-hidden="true" style="position:absolute;left:92%;top:64%;transform:rotate(60deg);opacity:.75"><path d="M0-10C7-6 8 4 0 10C-8 4-7-6 0-10Z" fill="#E2BC82"/><path d="M0-8V9" stroke="#8A6247" stroke-width="1" fill="none" opacity=".5"/></svg><svg width="20" height="20" viewBox="-12 -12 24 24" class="hoja" aria-hidden="true" style="position:absolute;left:54%;top:86%;transform:rotate(-50deg);opacity:.75"><path d="M0-10C7-6 8 4 0 10C-8 4-7-6 0-10Z" fill="#CFA07A"/><path d="M0-8V9" stroke="#8A6247" stroke-width="1" fill="none" opacity=".5"/></svg>
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px; position: relative">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<span style="align-self: flex-start; font-family: Caveat, cursive; font-weight: 700; font-size: 28px; color: #9A6A4C; transform: rotate(-2deg)">estamos plantando algo bonito…</span>
+<p style="margin: 0; font-family: 'Caveat Brush', Caveat, cursive; font-size: clamp(84px, 11vw, 150px); line-height: 0.9; color: #7A5238; transform: rotate(-3deg); transform-origin: left center">Otoño 2027</p>
+<svg viewBox="0 0 420 18" preserveAspectRatio="none" aria-hidden="true" style="width: min(420px, 80%); height: 16px; margin-top: -6px"><path d="M4 11 C 70 4, 140 15, 210 9 S 350 5, 416 10" stroke="#C99366" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7"/></svg>
+<h1 style="font-size: clamp(32px, 3.6vw, 46px); color: #2E3B43">Abrimos en Guía de Isora</h1>
+<p style="font-size: 20px; max-width: 560px; color: #5E5148">Para que cada niño aprenda a su manera: cerca de casa, sin prisas y con la familia siempre al tanto.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
+<a href="#avisame" style="background: #3F7F82; color: #fff; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 999px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Quiero que me avisen</a>
+<a href="https://instagram.com/isoracentro" style="background: rgba(255,255,255,.55); color: #2E3B43; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 999px; border: 1.5px solid #D8C3AE; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Síguenos en Instagram</a>
+</div>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<svg viewBox="-80 -120 160 140" style="width: 100%; max-width: 420px; height: auto" role="img" aria-label="Drago con la copa de círculos de colores, símbolo de Isora">
+<ellipse cx="0" cy="10" rx="62" ry="6" fill="#DCE9E8"/>
+<path d="M0 8 C-2 -8 -3 -24 0 -40" stroke="#4A5A62" stroke-width="6" fill="none" stroke-linecap="round"/>
+<g stroke="#4A5A62" stroke-width="3.4" fill="none" stroke-linecap="round"><path d="M0 -38 C-10 -48 -28 -56 -36 -70"/><path d="M0 -38 C-5 -52 -13 -72 -16 -86"/><path d="M0 -38 C5 -52 13 -72 16 -86"/><path d="M0 -38 C10 -48 28 -56 36 -70"/></g>
+<circle cx="-38" cy="-71" r="15" fill="#A9D1D0"/><circle cx="-16" cy="-88" r="17" fill="#F2DBA6"/><circle cx="16" cy="-88" r="17" fill="#EDC2AA"/><circle cx="38" cy="-71" r="15" fill="#A9D1D0"/><circle cx="0" cy="-100" r="13" fill="#CFE4E3"/>
+<circle cx="-62" cy="-30" r="3" fill="#F2DBA6"/><circle cx="58" cy="-24" r="3.5" fill="#EDC2AA"/><circle cx="-60" cy="-104" r="3.5" fill="#A9D1D0"/>
+</svg>
+<span style="font-family: Caveat, cursive; font-weight: 700; font-size: 24px; color: #8A6247; transform: rotate(2deg)">los dragos crecen despacito, pero crecen</span>
+</div>
+</div>
+</section>
+
+<!-- LO QUE HAREMOS -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: end; gap: 12px 40px; margin-bottom: 32px">
+<h2 style="font-size: clamp(32px, 3.8vw, 46px); flex: 1 1 420px">Lo que podrán encontrar</h2>
+<p style="flex: 1 1 380px; color: #6B7479">Sesiones individuales o en grupo, con un plan hecho para cada niño.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px">
+<div style="background: #fff; border: 1px solid #ECE6DC; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 52px; height: 52px; border-radius: 50%; background: #F6EAD0; display: grid; place-items: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E3B43" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg></span>
+<h3 style="font-size: 24px">Pedagogía</h3>
+<p style="color: #6B7479">Refuerzo de lectura, escritura y matemáticas desde la base, para que entienda y no solo memorice.</p>
+</div>
+<div style="background: #fff; border: 1px solid #ECE6DC; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 52px; height: 52px; border-radius: 50%; background: #F5E1D6; display: grid; place-items: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E3B43" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0-3 11.2V17h6v-2.8A6 6 0 0 0 12 3zM9 21h6"/></svg></span>
+<h3 style="font-size: 24px">Dificultades de aprendizaje</h3>
+<p style="color: #6B7479">Acompañamiento a niños con dislexia, discalculia, dificultades de atención u otras necesidades educativas.</p>
+</div>
+<div style="background: #fff; border: 1px solid #ECE6DC; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 52px; height: 52px; border-radius: 50%; background: #E1EEED; display: grid; place-items: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E3B43" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4M16 2v4M4 10h16M8 14h3M8 17h6"/></svg></span>
+<h3 style="font-size: 24px">Organización y estudio</h3>
+<p style="color: #6B7479">Hábitos, agenda y técnicas de estudio para que los deberes dejen de ser una batalla en casa.</p>
+</div>
+<div style="background: #fff; border: 1px solid #ECE6DC; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 52px; height: 52px; border-radius: 50%; background: #E8EAEE; display: grid; place-items: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E3B43" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2.5 1.2-4.5 4-4.5"/></svg></span>
+<h3 style="font-size: 24px">Orientación a familias</h3>
+<p style="color: #6B7479">Les contamos cómo va, qué pueden hacer en casa y les ayudamos a hablar con el colegio.</p>
+</div>
+</div>
+</section>
+
+<!-- MATERIAL GRATIS -->
+<section id="recursos" style="background: #FFFFFF; border-top: 1px solid #ECE6DC; border-bottom: 1px solid #ECE6DC">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 96px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 760px; flex: 1 1 420px; min-width: 0">
+<span style="font-family: Caveat, cursive; font-size: 28px; color: #B8785C">para descargar gratis</span>
+<h2 style="font-size: clamp(30px, 3.4vw, 42px); margin: 0">Material de lectoescritura</h2>
+<p style="font-size: 18px; margin: 0">Diez actividades que usamos en sesión, listas para imprimir, recortar y plastificar. Cada una trae una página de guía con el objetivo, el montaje y cómo usarla en casa o en el aula.</p>
+</div>
+<div style="flex: none; display: flex; align-items: flex-end; gap: 6px">
+<span style="font-family: Caveat, cursive; font-size: 22px; line-height: 1.05; color: #B8785C; text-align: center; max-width: 170px; transform: rotate(-4deg); margin-bottom: 70px">psst… yo ya me he plastificado una hoja. Recomiendo.</span>
+<img src="img/dragui.png" alt="Dragui, la mascota de Isora, saludando" style="width: 150px; height: auto; display: block">
+</div>
+</div>
+<div class="rejilla-rec" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 20px">
+<article style="background: #FFFFFF; border: 1px solid #ECE6DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #FAF7F2; padding: 18px 18px 0; display: flex; justify-content: center"><img src="img/recursos/01.jpg" loading="lazy" alt="Vista previa de Letra inicial" style="width: 100%; max-width: 190px; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; border-radius: 6px 6px 0 0; box-shadow: 0 2px 10px rgba(46,59,67,0.08); display: block"></div>
+<div style="padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: #3F7F82"><span style="background: #E2EEED; border-radius: 999px; padding: 3px 10px">PDF</span><span style="color: #8A9296">4–5 años</span></div>
+<h3 style="font-size: 20px; margin: 0">Letra inicial</h3>
+<p style="font-size: 15px; color: #5C686E; margin: 0; flex: 1">Tarjetas de pinza para descubrir con qué letra empieza cada palabra.</p>
+<div style="margin-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-family: Fredoka, Nunito, sans-serif; font-weight: 600; font-size: 22px; color: #3F7F82">Gratis</span><a href="recursos/01_Letra_inicial_Isora.pdf" download="01_Letra_inicial_Isora.pdf" style=" text-decoration: none; background: #3F7F82; color: #FFFFFF; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Descargar</a></div>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #ECE6DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #FAF7F2; padding: 18px 18px 0; display: flex; justify-content: center"><img src="img/recursos/02.jpg" loading="lazy" alt="Vista previa de Traza la letra" style="width: 100%; max-width: 190px; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; border-radius: 6px 6px 0 0; box-shadow: 0 2px 10px rgba(46,59,67,0.08); display: block"></div>
+<div style="padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: #3F7F82"><span style="background: #E2EEED; border-radius: 999px; padding: 3px 10px">PDF</span><span style="color: #8A9296">4–6 años</span></div>
+<h3 style="font-size: 20px; margin: 0">Traza la letra</h3>
+<p style="font-size: 15px; color: #5C686E; margin: 0; flex: 1">Tarjetas borrables para trazar m, p, l, s, t y n sobre pauta escolar.</p>
+<div style="margin-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-family: Fredoka, Nunito, sans-serif; font-weight: 600; font-size: 22px; color: #3F7F82">Gratis</span><a href="recursos/02_Traza_la_letra_Isora.pdf" download="02_Traza_la_letra_Isora.pdf" style=" text-decoration: none; background: #3F7F82; color: #FFFFFF; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Descargar</a></div>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #ECE6DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #FAF7F2; padding: 18px 18px 0; display: flex; justify-content: center"><img src="img/recursos/03.jpg" loading="lazy" alt="Vista previa de Formo palabras" style="width: 100%; max-width: 190px; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; border-radius: 6px 6px 0 0; box-shadow: 0 2px 10px rgba(46,59,67,0.08); display: block"></div>
+<div style="padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: #3F7F82"><span style="background: #E2EEED; border-radius: 999px; padding: 3px 10px">PDF</span><span style="color: #8A9296">5–6 años</span></div>
+<h3 style="font-size: 20px; margin: 0">Formo palabras</h3>
+<p style="font-size: 15px; color: #5C686E; margin: 0; flex: 1">Letras móviles para construir palabras sonido a sonido, antes de escribirlas.</p>
+<div style="margin-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-family: Fredoka, Nunito, sans-serif; font-weight: 600; font-size: 22px; color: #3F7F82">Gratis</span><a href="recursos/03_Formo_palabras_Isora.pdf" download="03_Formo_palabras_Isora.pdf" style=" text-decoration: none; background: #3F7F82; color: #FFFFFF; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Descargar</a></div>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #ECE6DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #FAF7F2; padding: 18px 18px 0; display: flex; justify-content: center"><img src="img/recursos/04.jpg" loading="lazy" alt="Vista previa de Lee y adivina" style="width: 100%; max-width: 190px; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; border-radius: 6px 6px 0 0; box-shadow: 0 2px 10px rgba(46,59,67,0.08); display: block"></div>
+<div style="padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: #3F7F82"><span style="background: #E2EEED; border-radius: 999px; padding: 3px 10px">PDF</span><span style="color: #8A9296">6–7 años</span></div>
+<h3 style="font-size: 20px; margin: 0">Lee y adivina</h3>
+<p style="font-size: 15px; color: #5C686E; margin: 0; flex: 1">Pequeñas adivinanzas escritas: se lee la pista y se elige el dibujo.</p>
+<div style="margin-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-family: Fredoka, Nunito, sans-serif; font-weight: 600; font-size: 22px; color: #3F7F82">Gratis</span><a href="recursos/04_Lee_y_adivina_Isora.pdf" download="04_Lee_y_adivina_Isora.pdf" style=" text-decoration: none; background: #3F7F82; color: #FFFFFF; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Descargar</a></div>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #ECE6DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #FAF7F2; padding: 18px 18px 0; display: flex; justify-content: center"><img src="img/recursos/05.jpg" loading="lazy" alt="Vista previa de Ordena la frase" style="width: 100%; max-width: 190px; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; border-radius: 6px 6px 0 0; box-shadow: 0 2px 10px rgba(46,59,67,0.08); display: block"></div>
+<div style="padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: #3F7F82"><span style="background: #E2EEED; border-radius: 999px; padding: 3px 10px">PDF</span><span style="color: #8A9296">6–8 años</span></div>
+<h3 style="font-size: 20px; margin: 0">Ordena la frase</h3>
+<p style="font-size: 15px; color: #5C686E; margin: 0; flex: 1">Frases desordenadas para leer y colocar; cada una de un color para autocorregirse.</p>
+<div style="margin-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-family: Fredoka, Nunito, sans-serif; font-weight: 600; font-size: 22px; color: #3F7F82">Gratis</span><a href="recursos/05_Ordena_la_frase_Isora.pdf" download="05_Ordena_la_frase_Isora.pdf" style=" text-decoration: none; background: #3F7F82; color: #FFFFFF; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Descargar</a></div>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #ECE6DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #FAF7F2; padding: 18px 18px 0; display: flex; justify-content: center"><img src="img/recursos/06.jpg" loading="lazy" alt="Vista previa de Memory de palabras" style="width: 100%; max-width: 190px; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; border-radius: 6px 6px 0 0; box-shadow: 0 2px 10px rgba(46,59,67,0.08); display: block"></div>
+<div style="padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: #3F7F82"><span style="background: #E2EEED; border-radius: 999px; padding: 3px 10px">PDF</span><span style="color: #8A9296">5–7 años</span></div>
+<h3 style="font-size: 20px; margin: 0">Memory de palabras</h3>
+<p style="font-size: 15px; color: #5C686E; margin: 0; flex: 1">Parejas de dibujo y palabra para jugar en familia mientras se lee.</p>
+<div style="margin-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-family: Fredoka, Nunito, sans-serif; font-weight: 600; font-size: 22px; color: #3F7F82">Gratis</span><a href="recursos/06_Memory_de_palabras_Isora.pdf" download="06_Memory_de_palabras_Isora.pdf" style=" text-decoration: none; background: #3F7F82; color: #FFFFFF; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Descargar</a></div>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #ECE6DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #FAF7F2; padding: 18px 18px 0; display: flex; justify-content: center"><img src="img/recursos/07.jpg" loading="lazy" alt="Vista previa de Dominó de sílabas" style="width: 100%; max-width: 190px; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; border-radius: 6px 6px 0 0; box-shadow: 0 2px 10px rgba(46,59,67,0.08); display: block"></div>
+<div style="padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: #3F7F82"><span style="background: #E2EEED; border-radius: 999px; padding: 3px 10px">PDF</span><span style="color: #8A9296">5–6 años</span></div>
+<h3 style="font-size: 20px; margin: 0">Dominó de sílabas</h3>
+<p style="font-size: 15px; color: #5C686E; margin: 0; flex: 1">Fichas que unen cada dibujo con su primera sílaba hasta cerrar el círculo.</p>
+<div style="margin-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-family: Fredoka, Nunito, sans-serif; font-weight: 600; font-size: 22px; color: #3F7F82">Gratis</span><a href="recursos/07_Domino_de_silabas_Isora.pdf" download="07_Domino_de_silabas_Isora.pdf" style=" text-decoration: none; background: #3F7F82; color: #FFFFFF; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Descargar</a></div>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #ECE6DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #FAF7F2; padding: 18px 18px 0; display: flex; justify-content: center"><img src="img/recursos/08.jpg" loading="lazy" alt="Vista previa de ¿Dónde suena?" style="width: 100%; max-width: 190px; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; border-radius: 6px 6px 0 0; box-shadow: 0 2px 10px rgba(46,59,67,0.08); display: block"></div>
+<div style="padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: #3F7F82"><span style="background: #E2EEED; border-radius: 999px; padding: 3px 10px">PDF</span><span style="color: #8A9296">4–6 años</span></div>
+<h3 style="font-size: 20px; margin: 0">¿Dónde suena?</h3>
+<p style="font-size: 15px; color: #5C686E; margin: 0; flex: 1">Escuchar si un sonido está al principio, en medio o al final de la palabra.</p>
+<div style="margin-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-family: Fredoka, Nunito, sans-serif; font-weight: 600; font-size: 22px; color: #3F7F82">Gratis</span><a href="recursos/08_Donde_suena_Isora.pdf" download="08_Donde_suena_Isora.pdf" style=" text-decoration: none; background: #3F7F82; color: #FFFFFF; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Descargar</a></div>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #ECE6DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #FAF7F2; padding: 18px 18px 0; display: flex; justify-content: center"><img src="img/recursos/09.jpg" loading="lazy" alt="Vista previa de ¿Sí o no?" style="width: 100%; max-width: 190px; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; border-radius: 6px 6px 0 0; box-shadow: 0 2px 10px rgba(46,59,67,0.08); display: block"></div>
+<div style="padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: #3F7F82"><span style="background: #E2EEED; border-radius: 999px; padding: 3px 10px">PDF</span><span style="color: #8A9296">6–8 años</span></div>
+<h3 style="font-size: 20px; margin: 0">¿Sí o no?</h3>
+<p style="font-size: 15px; color: #5C686E; margin: 0; flex: 1">Frases verdaderas y disparatadas para leer pensando en lo que dicen.</p>
+<div style="margin-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-family: Fredoka, Nunito, sans-serif; font-weight: 600; font-size: 22px; color: #3F7F82">Gratis</span><a href="recursos/09_Si_o_no_Isora.pdf" download="09_Si_o_no_Isora.pdf" style=" text-decoration: none; background: #3F7F82; color: #FFFFFF; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Descargar</a></div>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #ECE6DC; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<div style="background: #FAF7F2; padding: 18px 18px 0; display: flex; justify-content: center"><img src="img/recursos/10.jpg" loading="lazy" alt="Vista previa de Sopa de letras" style="width: 100%; max-width: 190px; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; border-radius: 6px 6px 0 0; box-shadow: 0 2px 10px rgba(46,59,67,0.08); display: block"></div>
+<div style="padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: #3F7F82"><span style="background: #E2EEED; border-radius: 999px; padding: 3px 10px">PDF</span><span style="color: #8A9296">6–8 años</span></div>
+<h3 style="font-size: 20px; margin: 0">Sopa de letras</h3>
+<p style="font-size: 15px; color: #5C686E; margin: 0; flex: 1">Dos sopas de letras borrables con letra grande y dibujos de apoyo.</p>
+<div style="margin-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-family: Fredoka, Nunito, sans-serif; font-weight: 600; font-size: 22px; color: #3F7F82">Gratis</span><a href="recursos/10_Sopa_de_letras_Isora.pdf" download="10_Sopa_de_letras_Isora.pdf" style=" text-decoration: none; background: #3F7F82; color: #FFFFFF; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Descargar</a></div>
+</div>
+</article>
+</div>
+<p style="font-size: 14px; color: #8A9296; margin: 0">Uso personal y de aula. Imprimir en cartulina a tamaño real (100 %). Si lo comparten, nos alegra que mencionen a @isoracentro.</p>
+</div>
+</section>
+
+
+<!-- AVISAME -->
+<section id="avisame" style="background: #F5E9E1">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 32px">
+<form class="isf" id="form-info" name="info" method="POST" action="https://formspree.io/f/mvkrlkdj" style="flex: 1 1 100%; background: #FFFFFF; border-radius: 24px; padding: clamp(22px, 3vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px 24px">
+<input type="hidden" name="_subject" value="Nueva solicitud desde isoracentro.es"><p hidden><label>No rellenar: <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+<div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
+<div style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 360px; min-width: 0">
+<span style="font-family: Caveat, cursive; font-size: 28px; color: #B8785C">sin compromiso</span>
+<h3 style="font-size: clamp(26px, 2.6vw, 34px)">Quiero más información</h3>
+<p style="font-size: 16px; color: #5C686E">Déjennos sus datos y les avisamos en cuanto abramos la matrícula. Si les corre prisa, les contactamos antes, cuando y como mejor les venga.</p>
+</div>
+<div style="flex: none; display: flex; align-items: center; gap: 4px">
+<span style="font-family: Caveat, cursive; font-size: 22px; line-height: 1.05; color: #B8785C; text-align: center; max-width: 150px; transform: rotate(3deg)">Dragui no tiene móvil, pero nosotros sí.</span>
+<img src="img/dragui.png" alt="" aria-hidden="true" style="width: 96px; height: auto; display: block; transform: scaleX(-1)">
+</div>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 700; color: #2E3B43">Nombre y apellidos<input type="text" name="nombre" autocomplete="name" required style="font: inherit; font-weight: 400; font-size: 16px; color: #2E3B43; background: #FAF7F2; border: 1px solid #E2DAD0; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 700; color: #2E3B43">Teléfono<input type="tel" name="telefono" autocomplete="tel" style="font: inherit; font-weight: 400; font-size: 16px; color: #2E3B43; background: #FAF7F2; border: 1px solid #E2DAD0; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 700; color: #2E3B43; grid-column: 1 / -1">Correo electrónico<input type="email" name="email" autocomplete="email" required style="font: inherit; font-weight: 400; font-size: 16px; color: #2E3B43; background: #FAF7F2; border: 1px solid #E2DAD0; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 700; color: #2E3B43; grid-column: 1 / -1">¿Cómo podemos ayudar?<span style="font-weight: 400; font-size: 14px; color: #6B7479">Cuéntennos brevemente: edad de su hijo o hija, curso y qué les preocupa.</span><textarea name="necesidad" rows="4" style="font: inherit; font-weight: 400; font-size: 16px; color: #2E3B43; background: #FAF7F2; border: 1px solid #E2DAD0; border-radius: 12px; padding: 12px 14px; box-sizing: border-box; width: 100%; resize: vertical"></textarea></label>
+<fieldset style="border: 0; padding: 0; margin: 0; min-width: 0"><legend style="font-size: 15px; font-weight: 700; color: #2E3B43; padding: 0; margin-bottom: 8px">Mejor horario para contactarles</legend><div style="display: flex; flex-wrap: wrap; gap: 8px"><label style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: #2E3B43; background: #FAF7F2; border: 1px solid #E2DAD0; border-radius: 999px; padding: 10px 16px; min-height: 44px; box-sizing: border-box"><input type="checkbox" name="horario" value="Mañana" style="width: 18px; height: 18px; accent-color: #3F7F82; margin: 0"> Mañana</label><label style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: #2E3B43; background: #FAF7F2; border: 1px solid #E2DAD0; border-radius: 999px; padding: 10px 16px; min-height: 44px; box-sizing: border-box"><input type="checkbox" name="horario" value="Mediodía" style="width: 18px; height: 18px; accent-color: #3F7F82; margin: 0"> Mediodía</label><label style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: #2E3B43; background: #FAF7F2; border: 1px solid #E2DAD0; border-radius: 999px; padding: 10px 16px; min-height: 44px; box-sizing: border-box"><input type="checkbox" name="horario" value="Tarde" style="width: 18px; height: 18px; accent-color: #3F7F82; margin: 0"> Tarde</label></div></fieldset>
+<fieldset style="border: 0; padding: 0; margin: 0; min-width: 0"><legend style="font-size: 15px; font-weight: 700; color: #2E3B43; padding: 0; margin-bottom: 8px">Prefieren que les contactemos por</legend><div style="display: flex; flex-wrap: wrap; gap: 8px"><label style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: #2E3B43; background: #FAF7F2; border: 1px solid #E2DAD0; border-radius: 999px; padding: 10px 16px; min-height: 44px; box-sizing: border-box"><input type="radio" name="medio" value="WhatsApp" style="width: 18px; height: 18px; accent-color: #3F7F82; margin: 0"> WhatsApp</label><label style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: #2E3B43; background: #FAF7F2; border: 1px solid #E2DAD0; border-radius: 999px; padding: 10px 16px; min-height: 44px; box-sizing: border-box"><input type="radio" name="medio" value="Llamada" style="width: 18px; height: 18px; accent-color: #3F7F82; margin: 0"> Llamada</label><label style="display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: #2E3B43; background: #FAF7F2; border: 1px solid #E2DAD0; border-radius: 999px; padding: 10px 16px; min-height: 44px; box-sizing: border-box"><input type="radio" name="medio" value="Correo" style="width: 18px; height: 18px; accent-color: #3F7F82; margin: 0"> Correo</label></div></fieldset>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #ECE6DC; padding-top: 18px">
+<label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; color: #3F4A50; line-height: 1.45"><input type="checkbox" name="privacidad" required style="width: 20px; height: 20px; accent-color: #3F7F82; margin: 2px 0 0; flex: none"><span>He leído y acepto la <a href="privacidad.html">política de privacidad</a>. Isora usará estos datos solo para responder a mi solicitud; no se cederán a terceros y puedo pedir su acceso, rectificación o supresión en hola@isoracentro.es.</span></label>
+<label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; color: #3F4A50; line-height: 1.45"><input type="checkbox" name="novedades" style="width: 20px; height: 20px; accent-color: #3F7F82; margin: 2px 0 0; flex: none"><span>Opcional: quiero que me avisen cuando se abra la matrícula.</span></label>
+<button type="submit" style="align-self: flex-start; font: inherit; font-weight: 800; font-size: 16px; color: #FFFFFF; background: #3F7F82; border: 0; border-radius: 999px; padding: 14px 28px; min-height: 48px; cursor: pointer">Quiero más información</button>
+</div>
+</form>
+<div style="flex: 1 1 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+<a href="https://wa.me/34635767129" style="background: #fff; color: #2E3B43; text-decoration: none; border-radius: 18px; padding: 18px 22px; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 700; color: #6B7479">WhatsApp</span><b style="font-size: 22px">635 767 129</b></a>
+<a href="mailto:hola@isoracentro.es" style="background: #fff; color: #2E3B43; text-decoration: none; border-radius: 18px; padding: 18px 22px; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 700; color: #6B7479">Correo</span><b style="font-size: 22px">hola@isoracentro.es</b></a>
+<a href="https://instagram.com/isoracentro" style="background: #fff; color: #2E3B43; text-decoration: none; border-radius: 18px; padding: 18px 22px; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 700; color: #6B7479">Instagram</span><b style="font-size: 22px">@isoracentro</b></a>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #FAF7F2; color: #6B7479; border-top: 1px solid #ECE6DC">
+<div style="max-width: 1200px; margin: 0 auto; padding: 36px 24px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; font-size: 14px">
+<span style="font-family: Fredoka, sans-serif; font-weight: 600; font-size: 24px; color: #2E3B43">isora</span>
+<span>Calle El Campo 1 · Guía de Isora, Tenerife</span>
+<span style="margin-left: auto; display: flex; flex-wrap: wrap; gap: 18px"><a href="aviso-legal.html" style="color: #6B7479">Aviso legal</a><a href="privacidad.html" style="color: #6B7479">Privacidad</a><a href="cookies.html" style="color: #6B7479">Cookies</a></span>
+</div>
+</footer>
+
+</div>
+
+
+<script>
+(function(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  function rnd(seed){ var x = Math.sin(seed*999.13)*43758.5453; return x - Math.floor(x); }
+  var grupos = [], seed = 1;
+  // Cada apartado se mueve entero: titulares, párrafos, tarjetas, botones, imagen y formulario
+  var sel = 'section h1, section h2, section h3, section p, section span[style*="Caveat"], section > div > div > svg, section a[style*="border-radius: 999px"], section [style*="grid-template-columns"] > *, section form, section img';
+  document.querySelectorAll(sel).forEach(function(el){
+    if (el.parentElement.closest('.bl')) return;
+    el.classList.add('bl');
+    grupos.push({ el: el, dx: (rnd(seed++) - .5) * 50, r: (rnd(seed++) - .5) * 5, p: null });
+  });
+  function ease(t){ return 1 - Math.pow(1 - t, 3); }
+  function aplicar(g, p){
+    var k = 1 - ease(p);
+    g.el.style.translate = k > 0.001 ? (g.dx*k).toFixed(1) + 'px ' + (110*k).toFixed(1) + 'px' : '';
+    g.el.style.rotate = k > 0.001 ? (g.r*k).toFixed(2) + 'deg' : '';
+    g.el.style.opacity = k > 0.001 ? (1 - 0.92*k).toFixed(3) : '';
+  }
+  // Se mide lo que se ve de cada bloque en la pantalla real (funciona también dentro de otra página)
+  var pasos = []; for (var i = 0; i <= 50; i++) pasos.push(i / 50);
+  var primera = true;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      var g = e.target._g;
+      if (primera && e.isIntersecting) { g.fijo = true; }
+      if (g.fijo) { aplicar(g, 1); return; }
+      var b = e.boundingClientRect, v = e.intersectionRect, p;
+      if (!e.isIntersecting) {
+        // fuera de la pantalla: si ya pasó hacia arriba, queda montado; si está por debajo, desmontado
+        p = (g.p !== null && g.p > 0.5) ? 1 : 0;
+        if (g.dirAbajo) p = 0;
+      } else if (v.top > b.top + 1) {
+        p = 1;                                   // se está yendo por arriba: entero
+      } else {
+        p = Math.min(1, v.height / Math.min(b.height, 260));   // asoma por abajo: se va montando
+        g.dirAbajo = true;
+      }
+      if (v.top > b.top + 1) g.dirAbajo = false;
+      g.p = p; aplicar(g, p);
+    });
+    primera = false;
+  }, { threshold: pasos });
+  grupos.forEach(function(g){ g.el._g = g; aplicar(g, 0); io.observe(g.el); });
+})();
+</script>
+<script>
+// Envío del formulario a Formspree sin salir de la web
+(function(){
+  var f = document.getElementById('form-info'); if (!f) return;
+  f.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var btn = f.querySelector('button[type="submit"], button:not([type])'); var txt = btn ? btn.textContent : '';
+    if (btn) { btn.disabled = true; btn.textContent = 'Enviando…'; }
+    fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
+      .then(function(r){ if (r.ok) { window.location.href = 'gracias.html'; } else { throw new Error(); } })
+      .catch(function(){
+        if (btn) { btn.disabled = false; btn.textContent = txt; }
+        alert('No se ha podido enviar. Inténtenlo de nuevo o escríbannos por WhatsApp al 635 767 129.');
+      });
+  });
+})();
+</script>
+</body>
+</html>
